@@ -1,0 +1,6 @@
+{
+  "name": "Sandringham Biology — Year 11 VCE Unit 1 AOS 1",
+  "description": "Interactive Year 11 VCE Biology Unit 1 Area of Study 1 learning hub featuring 18 structured lessons, 7 visual biology simulations, a 25-question exam practice quiz, and live coursework tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
